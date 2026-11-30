@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 class Settings:
-    GEMIN_API_KEY = os.getenv("GEMIN_API_KEY")
+    GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
     QDRANT_API_KEY = os.getenv("QDRANT_API_KEY")
     QDRANT_URL = os.getenv("QDRANT_CLUSTER_ENDPOINT")
     QDRANT_COLLECTION = "KubernetesRAG"
